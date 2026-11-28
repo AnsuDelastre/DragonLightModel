@@ -1,0 +1,13 @@
+{
+  "models": [
+    {
+      "id": "sft_targeted_50k",
+      "display_name": "龙之光 50K",
+      "version": "1.0.0",
+      "size": 123456789,
+      "sha256": "<.dlm 的 SHA-256>",
+      "download_url": "https://github.com/AnsuDelastre/DragonLightModel/releases/download/v1.0.0/sft_targeted_50k.dlm",
+      "min_app_version": "0.0.1-beta"
+    }
+  ]
+}
