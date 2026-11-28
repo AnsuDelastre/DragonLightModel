@@ -1,0 +1,7 @@
+{
+  "id": "2026-11-28-v0.0.1-beta",
+  "title": "龙之光DL 0.0.1-beta 发布",
+  "body": "首个测试版本发布，包含桌面端与 Android 客户端。\n\n- 支持中英文切换、日夜主题\n- 新增加密模型容器 .dlm\n- 优化界面自适应与推理性能",
+  "url": "https://github.com/AnsuDelastre/DragonLightModel/releases/tag/v0.0.1-beta",
+  "force_update": false
+}
