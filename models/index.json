@@ -1,0 +1,26 @@
+{
+  "models": [
+    {
+      "name": "longzhiguang-309m",
+      "file": "models/longzhiguang-309m.dlm",
+      "sha256": "9f3f97f3520a98a338d2a40a8b7dd8db929d8ee553f23a5928a10ecded56333a",
+      "size": 619778944,
+      "desc": "龙之光DL 309M 桌面版（加密 DLM2 容器，运行时动态解密到内存加载）",
+      "version": "0.0.1-beta",
+      "tag": "v0.0.1-beta",
+      "asset": "longzhiguang-309m.dlm",
+      "platform": "desktop"
+    },
+    {
+      "name": "longzhiguang-309m-android",
+      "file": "models/longzhiguang-309m-android.dlm",
+      "sha256": "8329b13a79f96bc64ba057c098c4063c0f07e1dab9bf27dcb4ed7b3702bd7634",
+      "size": 318055956,
+      "desc": "龙之光DL 309M 安卓版（ONNX int8，加密 DLM2 容器，与安装包内置模型一致）",
+      "version": "0.0.1-beta",
+      "tag": "v0.0.1-beta",
+      "asset": "longzhiguang-309m-android.dlm",
+      "platform": "android"
+    }
+  ]
+}
